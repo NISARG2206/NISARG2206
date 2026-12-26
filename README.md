@@ -300,7 +300,7 @@ A comprehensive dealership management suite for vehicle sales, service schedulin
 
 | Platform | Link |
 |:---------|:-----|
-| 💼 **LinkedIn** | [linkedin.com/in/nisarg-patel-682a182b5](https://www.linkedin.com/in/nisarg-patel-682a182b5) |
+| 💼 **LinkedIn** | [www.linkedin.com/in/22-nisarg-patel](www.linkedin.com/in/22-nisarg-patel) |
 | 🐙 **GitHub** | [github.com/NISARG2206](https://github.com/NISARG2206) |
 | 📧 **Email** | nisargkpatel2222006@gmail.com <!-- CUSTOMIZE: Your real email --> |
 
@@ -339,47 +339,6 @@ A comprehensive dealership management suite for vehicle sales, service schedulin
 
 </div>
 
-<!-- ╔══════════════════════════════════════════════════════════════════╗
-     ║  SECTION 19: CONTRIBUTION SNAKE ANIMATION                      ║
-     ╚══════════════════════════════════════════════════════════════════╝ -->
-
-<!-- 
-  NOTE: The snake animation below requires a GitHub Action to generate.
-  
-  To enable it:
-  1. Go to your NISARG2206/NISARG2206 repository
-  2. Click Actions → New Workflow → set up a workflow yourself
-  3. Paste the following YAML and commit:
-
-  name: Generate Snake
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-  jobs:
-    build:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: Platane/snk@v3
-          with:
-            github_user_name: NISARG2206
-            outputs: |
-              dist/github-snake.svg
-              dist/github-snake-dark.svg?palette=github-dark
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        - uses: crazy-max/ghaction-github-pages@v3
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  4. Run the workflow manually once
-  5. The images will be available at the URLs below
-  
-  If you don't want to set this up, simply delete this section.
--->
 
 <div align="center">
   <picture>
