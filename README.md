@@ -14,10 +14,10 @@
 
 ## About Me
 
-I am a **Computer Engineering student** in India focused on full-stack web development, software architecture, and database design. I enjoy building practical, maintainable applications—from procurement ERPs to dealership management portals—that solve real operational problems.
+I am a **Computer Engineering student** in India focused on full-stack web development, data-driven dashboards, and backend architecture. I enjoy building practical, maintainable applications—from sustainable crop and groundwater planning tools to real-time epidemiological surveillance systems.
 
 - 🎓 Pursuing **B.E. in Computer Engineering**
-- 🔭 Currently building full-stack web applications and RESTful backends
+- 🔭 Currently building full-stack web applications and ML-backed analytics dashboards
 - 🌱 Focusing on **Data Structures & Algorithms**, **API Design**, and **React / Next.js**
 - 💼 Open to **software engineering internships and entry-level roles**
 - 📫 Reach me at **nisargkpatel2222006@gmail.com**
@@ -27,12 +27,12 @@ I am a **Computer Engineering student** in India focused on full-stack web devel
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,py,cpp,c,html,css,nodejs,mysql,sqlite,git,github,vscode,idea" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,js,py,cpp,c,html,css,react,tailwind,vite,nodejs,fastapi,mysql,sqlite,git,github,vscode,idea" alt="Tech Stack" />
 </p>
 
 - **Languages:** Java, JavaScript (ES6+), Python, C++, C, SQL
-- **Frontend:** HTML5, CSS3, Responsive Web Design
-- **Backend & Databases:** Node.js, Python (`http.server`), REST APIs, MySQL, SQLite
+- **Frontend:** React, Vite, Tailwind CSS, HTML5, CSS3, Responsive Web Design
+- **Backend & Databases:** FastAPI, Node.js, REST APIs, MySQL, SQLite
 - **Tools:** Git, GitHub, VS Code, IntelliJ IDEA
 
 ---
@@ -43,32 +43,32 @@ I am a **Computer Engineering student** in India focused on full-stack web devel
 <tr>
 <td width="50%" valign="top">
 
-### [VendorBridge ERP](https://github.com/NISARG2206/Vendor-ERM)
-*Procurement & Vendor Management Portal*
+### [Varuna](https://github.com/NISARG2206/varuna)
+*Sustainable Crop & Groundwater Planning Platform*
 
-Role-based procurement system managing the complete RFQ-to-Payment lifecycle.
+Web application for visualizing crop water requirements and groundwater sustainability across Gujarat's districts.
 
-- 4-role authentication (Admin, Officer, Manager, Vendor)
-- End-to-end RFQ creation, bidding, and quote comparison
-- Automated 3-Way Match (PO × Goods Receipt × Invoice)
-- SMTP email alerts with local outbox fallback and spend analytics
+- Interactive Leaflet map for district-level groundwater depth and crop distribution
+- Scenario simulator to adjust crop areas (Cotton, Groundnut, Wheat, Pearl Millet) and model water demand vs. economic yield
+- Pareto optimizer for multi-crop allocation sweeps
+- Historical groundwater & agricultural Data Explorer backed by Python ML scripts
 
-**Stack:** `Python` · `JavaScript` · `HTML5` · `CSS3`
+**Stack:** `React` · `Vite` · `Tailwind CSS` · `Leaflet` · `Recharts` · `Python`
 
 </td>
 <td width="50%" valign="top">
 
-### [Vorsprung Motorworks](https://github.com/NISARG2206)
-*Car Dealership & Service Management System*
+### [BioSurveillance Engine](https://github.com/NISARG2206/MultivariateEngine)
+*Real-Time Multivariate Bio-Surveillance System*
 
-Dealership management suite for vehicle sales, service scheduling, and transaction tracking.
+Real-time anomaly detection backend and web dashboard for monitoring public health signals across zipcodes.
 
-- Vehicle inventory management with valuation engine
-- Separate Admin and Customer dashboards
-- Service bay scheduling and repair tracking
-- Complete payment ledger and reporting panel
+- Interactive Leaflet map with dynamic GeoJSON heatmap overlays and zipcode markers
+- Real-time clinical data streaming paired with statistical anomaly detection
+- Role-based access control (Public Health Officer vs. Surveillance Analyst views)
+- Outbreak simulation sandbox for testing alert triggers under surge scenarios
 
-**Stack:** `JavaScript` · `MySQL` · `HTML5` · `CSS3`
+**Stack:** `FastAPI` · `Python` · `SQLite` · `JavaScript` · `Leaflet`
 
 </td>
 </tr>
